@@ -15,7 +15,7 @@ connectDB();
 
 app.use(logger);
 
-app.use(cors(corsOptions));
+app.use(cors());
 
 app.use(express.json());
 
@@ -33,6 +33,7 @@ app.use("/attendance", require("./routes/attendanceRoutes"));
 app.use("/time_schedule", require("./routes/timeScheduleRoutes"));
 app.use("/staff", require("./routes/staffRoutes"));
 app.use("/student", require("./routes/studentRoutes"));
+app.use("/qr-attendance", require("./routes/qrAttendanceRoutes"));
 
 app.all("*", (req, res) => {
   res.status(404);

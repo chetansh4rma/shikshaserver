@@ -4,13 +4,14 @@
   "description": "REST API for Kollege",
   "main": "server.js",
   "scripts": {
-    "start": "node server",
+    "start": "nodemon server",
     "dev": "node --watch server"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@nanostores/react": "github:ai/react",
     "bcrypt": "^5.1.0",
     "cookie-parser": "^1.4.6",
     "cors": "^2.8.5",
@@ -18,6 +19,8 @@
     "express": "^4.18.2",
     "express-async-handler": "^1.2.0",
     "mongoose": "^7.0.3",
-    "uuid": "^9.0.0"
+    "nodemon": "^3.1.10",
+    "qrcode": "^1.5.4",
+    "uuid": "^9.0.1"
   }
 }

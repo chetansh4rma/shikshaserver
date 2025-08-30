@@ -73,7 +73,7 @@ const getAllPapers = asyncHandler(async (req, res) => {
   if (!req?.params?.studentId) {
     return res.status(400).json({ message: "Student ID Missing" });
   }
-
+console.log("hi")
   const papers = await Paper.aggregate([
     {
       $lookup: {

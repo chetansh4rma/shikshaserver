@@ -77,7 +77,7 @@ const getInternalStudent = asyncHandler(async (req, res) => {
 // @access Private
 const addInternal = asyncHandler(async (req, res) => {
   const { paper, marks } = req.body;
-
+console.log(marks);
   // Confirm Data
   if (!paper || !marks) {
     return res
